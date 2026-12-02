@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="aqsa">
+<head>
+<style>html,body{background:#0C2B27}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0C2B27">
+<meta name="color-scheme" content="dark light">
+<title>ولذكر الله أكبر</title>
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ذكر الله">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/design.css">
+<link rel="stylesheet" href="css/splash.css">
+<link rel="stylesheet" href="css/home2.css">
+<link rel="stylesheet" href="css/ds-base.css">
+<link rel="stylesheet" id="dscss" href="css/ds.css">
+</head>
+<body>
+<div id="app">
+  <div class="pattern" aria-hidden="true"><svg viewBox="0 0 390 380" preserveAspectRatio="xMidYMin slice"><defs><pattern id="st" width="78" height="78" patternUnits="userSpaceOnUse"><g fill="none" stroke="var(--ac)" stroke-width="1.2"><rect x="19" y="19" width="40" height="40"/><rect x="19" y="19" width="40" height="40" transform="rotate(45 39 39)"/><circle cx="39" cy="39" r="9"/></g></pattern></defs><rect width="390" height="380" fill="url(#st)"/></svg></div>
+  <main id="view" aria-live="polite"></main>
+  <nav id="nav" aria-label="التنقل الرئيسي"></nav>
+</div>
+<script>
+/* old-WebView detector (plain ES5 on purpose) */
+(function(){
+  function sup(p,v){try{return !!(window.CSS&&CSS.supports&&CSS.supports(p,v));}catch(e){return false;}}
+  var severe=!(window.Promise&&sup('display','grid')&&sup('--a','0')&&window.localStorage);
+  var flexGap=true;
+  try{var d=document.createElement('div');d.style.cssText='display:flex;flex-direction:column;row-gap:1px;position:absolute;visibility:hidden';d.innerHTML='<i></i><i></i>';document.body.appendChild(d);flexGap=d.scrollHeight===1;document.body.removeChild(d);}catch(e){}
+  if(!severe&&flexGap)return;
+  window.__oldWebView=severe?2:1;
+  document.addEventListener('DOMContentLoaded',function(){
+    var b=document.createElement('div');b.id='compatbar';
+    b.innerHTML=(severe?'متصفح جهازك قديم جداً وقد لا يعمل التطبيق بشكل صحيح. ':'متصفح جهازك قديم؛ قد تظهر بعض العناصر متقاربة. ')+'حدّث نظام جهازك أو متصفحك إلى آخر إصدار.<button type="button">حسناً</button>';
+    b.querySelector('button').onclick=function(){b.parentNode.removeChild(b);};
+    document.body.appendChild(b);
+  });
+})();
+</script>
+<script src="js/wipe.js"></script>
+<script src="js/adhan.umd.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/hisn.js"></script>
+<script src="js/hijri.js"></script>
+<script src="js/themes.js"></script>
+<script src="js/tint.js"></script>
+<script src="js/whatsnew.js"></script>
+<script src="js/web.js"></script>
+<script src="js/themeimg.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/customtheme.js"></script>
+<script src="js/prayer.js"></script>
+<script src="js/reminders.js"></script>
+<script src="js/qverse.js"></script>
+<script src="js/mushaf.js"></script>
+<script src="js/splash.js"></script>
+<script src="data/prophets.js"></script>
+<script src="js/prophets.js"></script>
+<script src="js/onboard.js"></script>
+<script src="js/adhan-screen.js"></script>
+<script src="js/hadith.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/hadiths.js"></script>
+<script src="js/sharhmap.js"></script>
+<script src="js/sharh.js"></script>
+<script src="js/hadithpage.js"></script>
+<script src="js/netsvc.js"></script>
+<script src="js/tasbih2.js"></script>
+<script src="js/pages2.js"></script>
+<script src="js/home2.js"></script>
+<script src="js/app.js"></script>
+<script src="js/dim.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/radio.js"></script>
+<script src="js/tilawa.js"></script>
+<script src="js/qiyam.js"></script>
+<script src="js/mosques.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/ambient.js"></script>
+<script src="js/qread.js"></script>
+<script src="js/hlib.js"></script>
+<script src="js/worship.js"></script>
+<script src="js/manasik.js"></script>
+<script>if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&!window.AndroidBridge){navigator.serviceWorker.register("sw.js").catch(function(){})}</script>
+</body>
+</html>
